@@ -13,6 +13,7 @@
 
 ##### A FAIRE APRES LE PREMIER RDV
 
+- [ ] Mail récap client
 - [ ] Agenda du sprint
 - [ ] Premiers Wireframes 
 - [ ] Devis
