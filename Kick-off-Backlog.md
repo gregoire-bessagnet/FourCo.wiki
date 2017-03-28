@@ -13,7 +13,15 @@
 
 ##### A FAIRE APRES LE PREMIER RDV
 
+- [x] Mail récap client
+- [ ] Agenda du sprint
+- [x] Premiers Wireframes 
+- [ ] Devis
+
+##### A FAIRE APRES LE DEUXIEME RDV CLIENT 
+
 - [ ] Mail récap client
 - [ ] Agenda du sprint
+- [ ] Présentation de la base de donnée au scrum master
 - [ ] Premiers Wireframes 
-- [ ] Devis
+- [ ] Devis à corriger
